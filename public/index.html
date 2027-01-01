@@ -25,6 +25,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/typsnitt/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/stil.css">
+<script type="module" src="/bildspel.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://oscarwennerstrom.se/#sida","url":"https://oscarwennerstrom.se/","name":"Oscar Wennerström","alternateName":["Oscar Wennerstrom","oscarwennerstrom.se"],"description":"Oscar Wennerström är systemutvecklare och jobbar fullstack med C#, .NET, Optimizely och PHP. Här samlas egna projekt, som rallyspelet Roslagen Rally och 3D-kontoret.","inLanguage":"sv-SE","publisher":{"@id":"https://oscarwennerstrom.se/#oscar"}},{"@type":"Person","@id":"https://oscarwennerstrom.se/#oscar","name":"Oscar Wennerström","alternateName":"Oscar Wennerstrom","url":"https://oscarwennerstrom.se/","jobTitle":"Systemutvecklare","worksFor":{"@type":"Organization","name":"IVEO","url":"https://iveo.se/"},"knowsAbout":["C#",".NET","Optimizely","PHP","JavaScript"],"sameAs":["https://www.linkedin.com/in/oscar-wennerstr%C3%B6m-60591942/","https://www.instagram.com/oscarw_89/"]},{"@type":"WebPage","@id":"https://oscarwennerstrom.se/#start","url":"https://oscarwennerstrom.se/","name":"Oscar Wennerström","isPartOf":{"@id":"https://oscarwennerstrom.se/#sida"},"about":{"@id":"https://oscarwennerstrom.se/#oscar"},"mainEntity":{"@id":"https://oscarwennerstrom.se/#oscar"},"inLanguage":"sv-SE","datePublished":"2027-01-01","dateModified":"2027-01-01","primaryImageOfPage":"https://oscarwennerstrom.se/bilder/delning.jpg"}]}</script>
 </head>
 <body>
@@ -33,22 +34,34 @@
 <p>Systemutvecklare som bygger saker på jobbet och på fritiden. Här samlar jag en del av det.</p>
 </header>
 <main>
-<a class="card" href="/roslagen-rally/">
-<img src="/bilder/norrsken-960.webp" srcset="/bilder/norrsken-480.webp 480w, /bilder/norrsken-960.webp 960w, /bilder/norrsken-1920.webp 1920w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="Rallybil på en snöig skogsväg under norrsken, ur spelet Roslagen Rally">
-<div class="band">
-<h2>Roslagen Rally</h2>
-<p class="lead">Ett rallyspel i webbläsaren, på riktiga vägar i Roslagen.</p>
+<div class="film">
+<img class="hero" src="/bilder/norrsken-960.webp" srcset="/bilder/norrsken-480.webp 480w, /bilder/norrsken-960.webp 960w, /bilder/norrsken-1920.webp 1920w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="Rallybil på en snöig skogsväg under norrsken">
+<a class="from" href="/roslagen-rally/">Roslagen Rally</a>
+<button type="button" hidden>Pausa</button>
+</div>
+<section class="band" aria-labelledby="spel">
+<h2 id="spel">Spel</h2>
+<ul class="games">
+<li><a class="card" href="/roslagen-rally/">
+<img src="/bilder/norrsken-960.webp" srcset="/bilder/norrsken-480.webp 480w, /bilder/norrsken-960.webp 960w, /bilder/norrsken-1920.webp 1920w" sizes="(max-width:700px) 90vw, 30vw" width="1920" height="1080" loading="lazy" alt="Rallybil på en snöig skogsväg under norrsken, ur spelet Roslagen Rally">
+<h3>Roslagen Rally</h3>
+<p>Ett rallyspel i webbläsaren, på riktiga vägar i Roslagen.</p>
 <p class="more">Se bilder och kör spelet</p>
-</div>
-</a>
-<a class="card" href="/3d-kontoret/">
-<img src="/bilder/kontor-sparvagn-960.webp" srcset="/bilder/kontor-sparvagn-480.webp 480w, /bilder/kontor-sparvagn-960.webp 960w, /bilder/kontor-sparvagn-1920.webp 1920w" sizes="100vw" width="1920" height="1080" loading="lazy" alt="Blå spårvagn framför Nordiska museet, ur spelet 3D-kontoret">
-<div class="band">
-<h2>3D-kontoret</h2>
-<p class="lead">IVEO:s kontor på Östermalm som ett spel, med stan utanför.</p>
+</a></li>
+<li><a class="card" href="/3d-kontoret/">
+<img src="/bilder/kontor-sparvagn-960.webp" srcset="/bilder/kontor-sparvagn-480.webp 480w, /bilder/kontor-sparvagn-960.webp 960w, /bilder/kontor-sparvagn-1920.webp 1920w" sizes="(max-width:700px) 90vw, 30vw" width="1920" height="1080" loading="lazy" alt="Blå spårvagn framför Nordiska museet, ur spelet 3D-kontoret">
+<h3>3D-kontoret</h3>
+<p>IVEO:s kontor på Östermalm som ett spel, med stan utanför.</p>
 <p class="more">Se bilder och gå in</p>
-</div>
-</a>
+</a></li>
+<li><a class="card" href="/roslagsbanan/">
+<img src="/bilder/bana-kort-960.webp" srcset="/bilder/bana-kort-480.webp 480w, /bilder/bana-kort-960.webp 960w, /bilder/bana-kort-1920.webp 1920w" sizes="(max-width:700px) 90vw, 30vw" width="1920" height="1080" loading="lazy" alt="Karta över Roslagsbanans tre linjer">
+<h3>Kör Roslagsbanan</h3>
+<p>Ett tågspel på den riktiga banan. Under utveckling.</p>
+<p class="more">Se kartorna och planen</p>
+</a></li>
+</ul>
+</section>
 <section class="routes band two" aria-labelledby="om">
 <h2 id="om">Om mig</h2>
 <div>
@@ -58,13 +71,18 @@
 <p><a href="https://www.linkedin.com/in/oscar-wennerstr%C3%B6m-60591942/">LinkedIn</a> och <a href="https://www.instagram.com/oscarw_89/">Instagram</a></p>
 </div>
 </section>
+<div class="film">
+<img class="hero" src="/bilder/kontor-sparvagn-960.webp" srcset="/bilder/kontor-sparvagn-480.webp 480w, /bilder/kontor-sparvagn-960.webp 960w, /bilder/kontor-sparvagn-1920.webp 1920w" sizes="100vw" width="1920" height="1080" loading="lazy" alt="Blå spårvagn framför Nordiska museet">
+<a class="from" href="/3d-kontoret/">3D-kontoret</a>
+<button type="button" hidden>Pausa</button>
+</div>
 <section class="band soon" aria-labelledby="snart">
 <h2 id="snart">Mer kommer snart</h2>
 <p>Fler projekt är på väg.</p>
 </section>
 </main>
 <footer class="band">
-<p>Källor och licenser för bilderna står på sidorna för <a href="/roslagen-rally/#kallor">Roslagen Rally</a> och <a href="/3d-kontoret/#kallor">3D-kontoret</a>.</p>
+<p>Källor och licenser för bilderna står på sidorna för <a href="/roslagen-rally/#kallor">Roslagen Rally</a>, <a href="/3d-kontoret/#kallor">3D-kontoret</a> och <a href="/roslagsbanan/#kallor">Kör Roslagsbanan</a>.</p>
 <p>© 2027 Oscar Wennerström.</p>
 </footer>
 </body>

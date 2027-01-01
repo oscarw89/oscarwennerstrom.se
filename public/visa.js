@@ -38,8 +38,8 @@ viewer.addEventListener('touchend', (e) => {
 addEventListener('resize', () => { if (viewer.open && big.src !== file(links[at])) big.src = file(links[at]); });
 
 const strip = document.querySelector('.strip'), arrows = document.querySelector('.arrows');
-arrows.hidden = false;
-arrows.addEventListener('click', (e) => {
+if (arrows) arrows.hidden = false; // sidor utan bildband har inga pilar
+arrows?.addEventListener('click', (e) => {
   const step = +e.target.closest('button')?.dataset.step;
   if (step) strip.scrollBy({ left: step * (strip.children[1].offsetLeft - strip.children[0].offsetLeft) });
 });

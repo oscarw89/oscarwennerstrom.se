@@ -42,10 +42,10 @@ footer p{max-width:76ch}
 .go:hover{text-decoration:underline}
 .home{margin:0 0 20px;font-size:17px}
 .card{display:block;text-decoration:none}
-.card img{height:clamp(300px,52vw,820px);object-fit:cover;object-position:50% 70%}
-.card .more{margin-top:1.2em;text-decoration:underline;text-underline-offset:.18em}
+.card img{aspect-ratio:16/10;object-fit:cover;object-position:50% 70%;margin-bottom:18px}
+.card p{margin:0 0 .5em}
+.card .more{text-decoration:underline;text-underline-offset:.18em}
 .card:hover .more{text-decoration-thickness:2px}
-.card:focus-visible{outline-offset:-3px}
 .routes a:focus-visible{outline-color:#fff}
 .routes li a{display:block;text-decoration:none}
 .routes li a:hover span{text-decoration:underline;text-underline-offset:.18em}
@@ -86,3 +86,10 @@ html:has(.viewer[open]){overflow:hidden}
 @media(max-width:700px){.strip li{flex-basis:84vw}.pair,.steps{grid-template-columns:minmax(0,1fr)}.posters{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:no-preference){.strip{scroll-behavior:smooth}}
 .go[target]::after,.posters strong::after{content:"\00a0↗";content:"\00a0↗" / " (öppnas i nytt fönster)";font-family:system-ui,sans-serif}
+@media(min-width:701px){.tre{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1100px}}
+.games{list-style:none;margin:clamp(24px,3vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,4vw,56px) clamp(16px,2.4vw,40px)}
+@media(max-width:700px){.games{grid-template-columns:minmax(0,1fr)}}
+.film .in{position:absolute;inset:0;opacity:0;transition:opacity 1.2s}
+.film .in.on{opacity:1}
+.from{position:absolute;left:max(5vw,20px);bottom:20px;min-height:44px;display:grid;place-content:center;padding:0 16px;border-radius:8px;background:#1a2136d9;color:#fff;font-size:16px}
+.from:focus-visible{outline-color:#fff}
