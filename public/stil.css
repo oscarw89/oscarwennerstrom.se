@@ -57,9 +57,9 @@ footer p{max-width:76ch}
 .arrows button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .strip{--side:max(5vw,20px);list-style:none;display:flex;gap:clamp(12px,2vw,28px);margin:clamp(24px,3vw,48px) calc(-1*var(--side)) 0;padding:4px var(--side) 16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--side)}
 .strip li{flex:0 0 42vw;scroll-snap-align:start}
-.strip a,.pair a{display:block;text-decoration:none;color:var(--soft)}
-.strip a:hover,.pair a:hover{color:var(--ink)}
-.strip img,.pair img{aspect-ratio:16/9;object-fit:cover;margin-bottom:10px}
+.strip a,.pair a,.smatt a{display:block;text-decoration:none;color:var(--soft)}
+.strip a:hover,.pair a:hover,.smatt a:hover{color:var(--ink)}
+.strip img,.pair img,.smatt img{aspect-ratio:16/9;object-fit:cover;margin-bottom:10px}
 .build{padding-top:clamp(28px,4vw,56px)}
 .pair{list-style:none;margin:clamp(24px,3vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(16px,2.4vw,40px)}
 .pair img{object-position:50% 100%}
@@ -95,4 +95,6 @@ html:has(.viewer[open]){overflow:hidden}
 .from:focus-visible{outline-color:#fff}
 .pair .wide{grid-column:1/-1}
 .two .steps{grid-template-columns:minmax(0,1fr);align-content:start;margin-top:clamp(24px,3vw,48px)}
-@media(min-width:701px){.strip.stor li{flex-basis:66vw}}
+.smatt{list-style:none;margin:clamp(20px,2vw,32px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(14px,2vw,32px)}
+@media(max-width:700px){.smatt{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grupp{margin-top:clamp(28px,3.4vw,56px)}

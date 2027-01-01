@@ -18,8 +18,16 @@ const games = {
     'kontor-platta': 'Helikopter på en upplyst platta på ett snöigt tak i skymningen',
     'kontor-vinter': 'Snötäckta tak i gryningsljus sedda från luften',
   }],
+  roslagsbanan: ['Kör Roslagsbanan', {
+    'bana-bom': 'Plankorsning i snö med fällda bommar och hjulspår över vägen',
+    'bana-front': 'Blått tåg snett framifrån, med stor vindruta',
+    'bana-natt': 'Tågets front i mörker med tända lyktor och skylten 27 Kårsta',
+    'bana-rals': 'Räls i motljus vid solnedgång, med en blank strimma i mitten',
+    'bana-signal': 'Grön och röd signal vid spåret i skymningen',
+    'bana-x10p': 'Äldre blått tåg med vit rand och röd strömavtagare',
+  }, 1600],
 };
-const deck = Object.entries(games).flatMap(([page, [game, list]]) => Object.entries(list).map(([file, alt]) => ({ page, game, file, alt })));
+const deck = Object.entries(games).flatMap(([page, [game, list, max = 1920]]) => Object.entries(list).map(([file, alt]) => ({ page, game, file, alt, max })));
 for (let i = deck.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [deck[i], deck[j]] = [deck[j], deck[i]]; }
 
 const boxes = [...document.querySelectorAll('.film')];
@@ -31,7 +39,7 @@ boxes.forEach((box, n) => {
     busy = true;
     const old = box.querySelector('img'), img = old.cloneNode(), s = mine[at = (at + 1) % mine.length], url = (w) => `/bilder/${s.file}-${w}.webp`;
     img.removeAttribute('fetchpriority'); img.loading = 'eager'; img.className = 'hero in'; img.alt = s.alt;
-    img.srcset = [480, 960, 1920].map((w) => `${url(w)} ${w}w`).join(', '); img.src = url(960);
+    img.srcset = [480, 960, s.max].map((w) => `${url(w)} ${w}w`).join(', '); img.src = url(960);
     try {
       await img.decode();
       old.after(img);
