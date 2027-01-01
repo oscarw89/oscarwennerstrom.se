@@ -11,10 +11,10 @@ function show(i) {
   for (const d of [1, -1]) new Image().src = file(links[(at + d + links.length) % links.length]);
 }
 for (const list of document.querySelectorAll('[data-visa]')) list.addEventListener('click', (e) => {
-  const a = e.target.closest('a');
+  const a = e.target.closest('a:not([rel])'); // länkar med rel går till fotots källa och licens
   if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
   e.preventDefault();
-  links = [...list.querySelectorAll('a')];
+  links = [...list.querySelectorAll('a:not([rel])')];
   show(links.indexOf(a));
   viewer.showModal();
 });
