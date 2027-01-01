@@ -1,4 +1,4 @@
-// Startsidans två bildspel. Bilderna blandas vid varje besök och delas upp, så att samma bild aldrig syns i båda.
+// Startsidans bildspel. Bilderna blandas vid varje besök.
 const games = {
   'roslagen-rally': ['Roslagen Rally', {
     hopp: 'Rallybilen i luften ovanför ett blått tåg, på väg mot en träramp',
@@ -22,6 +22,7 @@ const games = {
     'bana-bom': 'Plankorsning i snö med fällda bommar och hjulspår över vägen',
     'bana-front': 'Blått tåg snett framifrån, med stor vindruta',
     'bana-natt': 'Tågets front i mörker med tända lyktor och skylten 27 Kårsta',
+    'bana-ormsta': 'Blått tåg med snö på taket vid en plattform i skymningen',
     'bana-rals': 'Räls i motljus vid solnedgång, med en blank strimma i mitten',
     'bana-signal': 'Grön och röd signal vid spåret i skymningen',
     'bana-x10p-front': 'Äldre blått tåg framifrån med tre frontrutor och skylten 27 Kårsta',
