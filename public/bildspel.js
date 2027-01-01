@@ -24,7 +24,8 @@ const games = {
     'bana-natt': 'Tågets front i mörker med tända lyktor och skylten 27 Kårsta',
     'bana-rals': 'Räls i motljus vid solnedgång, med en blank strimma i mitten',
     'bana-signal': 'Grön och röd signal vid spåret i skymningen',
-    'bana-x10p': 'Äldre blått tåg med vit rand och röd strömavtagare',
+    'bana-x10p-front': 'Äldre blått tåg framifrån med tre frontrutor och skylten 27 Kårsta',
+    'bana-x10p-morker': 'Äldre blått tåg i mörker med tända lyktor och ljus i kupén',
   }, 1600],
 };
 const deck = Object.entries(games).flatMap(([page, [game, list, max = 1920]]) => Object.entries(list).map(([file, alt]) => ({ page, game, file, alt, max })));

@@ -26,6 +26,7 @@
 <link rel="preload" href="/typsnitt/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/stil.css">
 <script type="module" src="/visa.js"></script>
+<script type="module" src="/snurr.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://oscarwennerstrom.se/#sida","url":"https://oscarwennerstrom.se/","name":"Oscar Wennerström","alternateName":["Oscar Wennerstrom","oscarwennerstrom.se"],"description":"Oscar Wennerström är systemutvecklare och jobbar fullstack med C#, .NET, Optimizely och PHP. Här samlas egna projekt, som rallyspelet Roslagen Rally och 3D-kontoret.","inLanguage":"sv-SE","publisher":{"@id":"https://oscarwennerstrom.se/#oscar"}},{"@type":"Person","@id":"https://oscarwennerstrom.se/#oscar","name":"Oscar Wennerström","alternateName":"Oscar Wennerstrom","url":"https://oscarwennerstrom.se/","jobTitle":"Systemutvecklare","worksFor":{"@type":"Organization","name":"IVEO","url":"https://iveo.se/"},"knowsAbout":["C#",".NET","Optimizely","PHP","JavaScript"],"sameAs":["https://www.linkedin.com/in/oscar-wennerstr%C3%B6m-60591942/","https://www.instagram.com/oscarw_89/"]},{"@type":"WebPage","@id":"https://oscarwennerstrom.se/roslagsbanan/#sidan","url":"https://oscarwennerstrom.se/roslagsbanan/","name":"Kör Roslagsbanan","isPartOf":{"@id":"https://oscarwennerstrom.se/#sida"},"inLanguage":"sv-SE","datePublished":"2027-01-01","dateModified":"2027-01-01","description":"Kör Roslagsbanan är ett tågspel i webbläsaren som är under utveckling. Linjerna till Kårsta, Österskär och Näsbypark ritas ur den riktiga kartan.","primaryImageOfPage":"https://oscarwennerstrom.se/bilder/delning-roslagsbanan.jpg"}]}</script>
 </head>
 <body>
@@ -58,7 +59,11 @@
 </section>
 <section class="band" aria-labelledby="taget">
 <h2 id="taget">Tågen tar form</h2>
-<p class="lead">Två tåg byggs i 3D. Tryck på en bild för att se den stor.</p>
+<p class="lead">Två tåg byggs i 3D. Dra i dem för att snurra, och tryck på en bild för att se den stor.</p>
+<div class="tva">
+<figure class="snurr"><div><video data-src="/film/snurr-x15p.mp4" poster="/bilder/bana-snurr-x15p.webp" width="1280" height="640" muted loop playsinline preload="none" aria-label="Främsta vagnen på X15p snurrar ett varv"></video><button type="button" hidden>Pausa</button></div><figcaption>X15p, det nya.</figcaption></figure>
+<figure class="snurr"><div><video data-src="/film/snurr-x10p.mp4" poster="/bilder/bana-snurr-x10p.webp" width="1280" height="640" muted loop playsinline preload="none" aria-label="Främsta vagnen på X10p snurrar ett varv"></video><button type="button" hidden>Pausa</button></div><figcaption>X10p, det gamla.</figcaption></figure>
+</div>
 <h3 class="grupp">X15p, det nya tåget</h3>
 <ul class="smatt" data-visa>
 <li><a href="/bilder/bana-natt-1600.webp"><img src="/bilder/bana-natt-960.webp" srcset="/bilder/bana-natt-480.webp 480w, /bilder/bana-natt-960.webp 960w, /bilder/bana-natt-1600.webp 1600w" sizes="(max-width:700px) 44vw, 29vw" width="1600" height="900" loading="lazy" alt="Tågets front i mörker med tända lyktor, en röd och en vit, och skylten 27 Kårsta i orange"><span>I mörker. Lyktorna och skylten lyser.</span></a></li>
@@ -70,7 +75,12 @@
 </ul>
 <h3 class="grupp">X10p, det gamla tåget</h3>
 <ul class="smatt" data-visa>
-<li><a href="/bilder/bana-x10p-1600.webp"><img src="/bilder/bana-x10p-960.webp" srcset="/bilder/bana-x10p-480.webp 480w, /bilder/bana-x10p-960.webp 960w, /bilder/bana-x10p-1600.webp 1600w" sizes="(max-width:700px) 44vw, 29vw" width="1600" height="900" loading="lazy" alt="3D-modell av ett äldre blått tåg med vit rand, tre frontrutor, vita dörrar och röd strömavtagare"><span>X10p på väg mot Kårsta.</span></a></li>
+<li><a href="/bilder/bana-x10p-front-1600.webp"><img src="/bilder/bana-x10p-front-960.webp" srcset="/bilder/bana-x10p-front-480.webp 480w, /bilder/bana-x10p-front-960.webp 960w, /bilder/bana-x10p-front-1600.webp 1600w" sizes="(max-width:700px) 44vw, 29vw" width="1600" height="900" loading="lazy" alt="Fronten på X10p med tre rutor, röd plog och skylten 27 Kårsta"><span>Fronten, med linje 27 på skylten.</span></a></li>
+<li><a href="/bilder/bana-x10p-kupe-1600.webp"><img src="/bilder/bana-x10p-kupe-960.webp" srcset="/bilder/bana-x10p-kupe-480.webp 480w, /bilder/bana-x10p-kupe-960.webp 960w, /bilder/bana-x10p-kupe-1600.webp 1600w" sizes="(max-width:700px) 44vw, 29vw" width="1600" height="900" loading="lazy" alt="Kupé med blå mönstrade säten, gula handtag och röd list i taket"><span>Kupén, med eget mönster på sätena.</span></a></li>
+<li><a href="/bilder/bana-x10p-hytt-1600.webp"><img src="/bilder/bana-x10p-hytt-960.webp" srcset="/bilder/bana-x10p-hytt-480.webp 480w, /bilder/bana-x10p-hytt-960.webp 960w, /bilder/bana-x10p-hytt-1600.webp 1600w" sizes="(max-width:700px) 44vw, 29vw" width="1600" height="900" loading="lazy" alt="Förarplats med svart instrumentpanel, hastighetsmätare och körspak"><span>Förarplatsen, med visare och knappar.</span></a></li>
+<li><a href="/bilder/bana-x10p-morker-1600.webp"><img src="/bilder/bana-x10p-morker-960.webp" srcset="/bilder/bana-x10p-morker-480.webp 480w, /bilder/bana-x10p-morker-960.webp 960w, /bilder/bana-x10p-morker-1600.webp 1600w" sizes="(max-width:700px) 44vw, 29vw" width="1600" height="900" loading="lazy" alt="X10p i mörker med tända lyktor och ljus i kupén"><span>I mörker, med ljus i kupén.</span></a></li>
+<li><a href="/bilder/bana-x10p-sida-1600.webp"><img src="/bilder/bana-x10p-sida-960.webp" srcset="/bilder/bana-x10p-sida-480.webp 480w, /bilder/bana-x10p-sida-960.webp 960w, /bilder/bana-x10p-sida-1600.webp 1600w" sizes="(max-width:700px) 44vw, 29vw" width="1600" height="900" loading="lazy" alt="Hela X10p med tre vagnar och röd strömavtagare"><span>Hela tåget, tre vagnar.</span></a></li>
+<li><a href="/bilder/bana-x10p-1600.webp"><img src="/bilder/bana-x10p-960.webp" srcset="/bilder/bana-x10p-480.webp 480w, /bilder/bana-x10p-960.webp 960w, /bilder/bana-x10p-1600.webp 1600w" sizes="(max-width:700px) 44vw, 29vw" width="1600" height="900" loading="lazy" alt="3D-modell av ett äldre blått tåg med vit rand, tre frontrutor, vita dörrar och röd strömavtagare"><span>En tidigare version, innan inredningen.</span></a></li>
 </ul>
 </section>
 <section class="band build" aria-labelledby="detaljer">
