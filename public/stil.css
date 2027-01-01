@@ -85,3 +85,4 @@ h3{margin:0 0 .35em;font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height
 html:has(.viewer[open]){overflow:hidden}
 @media(max-width:700px){.strip li{flex-basis:84vw}.pair,.steps{grid-template-columns:minmax(0,1fr)}.posters{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:no-preference){.strip{scroll-behavior:smooth}}
+.go[target]::after,.posters strong::after{content:"\00a0↗";content:"\00a0↗" / " (öppnas i nytt fönster)";font-family:system-ui,sans-serif}
