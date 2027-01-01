@@ -1,6 +1,6 @@
 # Oscar Wennerström
 
-> Oscar Wennerström är systemutvecklare och jobbar fullstack med C#, .NET, Optimizely och PHP. Här samlas egna projekt. Först ut är rallyspelet Roslagen Rally.
+> Oscar Wennerström är systemutvecklare och jobbar fullstack med C#, .NET, Optimizely och PHP. Här samlas egna projekt, som rallyspelet Roslagen Rally och 3D-kontoret.
 
 Innehållet får läsas, citeras och länkas i svar. Det får inte användas för att träna AI-modeller.
 
@@ -11,3 +11,4 @@ Oscar Wennerström har jobbat som fullstackutvecklare sedan 2010, mest med C#, .
 ## Projekt
 
 - [Roslagen Rally](https://oscarwennerstrom.se/roslagen-rally/): ett rallyspel för en spelare som körs i webbläsaren, på riktiga vägar i Roslagen. Tio etapper på sammanlagt 91 km, fyra bilar och fyra årstider. Vägarna kommer från OpenStreetMap och höjderna mest från Lantmäteriets markhöjdmodell. Husens form kommer också från Lantmäteriet, och takens form räknas fram ur laserdata där den finns. Spelet är under utveckling och inte öppet än.
+- [3D-kontoret](https://oscarwennerstrom.se/3d-kontoret/): IVEO:s kontor på Östermalm som ett flerspelarspel i webbläsaren, med Östermalm, Gärdet och en del av Djurgården utanför. Planlösningen kommer från arkitektens ritning, stan från OpenStreetMap och höjderna från Lantmäteriet. Det går att spela på dator på https://kontoret.iveo.workers.dev/.

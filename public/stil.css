@@ -38,6 +38,8 @@ footer p{max-width:76ch}
 .lost{min-height:100vh;display:grid;align-content:center;gap:20px}
 .lost h1{font-size:clamp(40px,7vw,104px)}
 @media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.go{display:inline-block;padding:13px 22px;border-radius:8px;background:var(--red);color:#fff;text-decoration:none}
+.go:hover{text-decoration:underline}
 .home{margin:0 0 20px;font-size:17px}
 .card{display:block;text-decoration:none}
 .card img{height:clamp(300px,52vw,820px);object-fit:cover;object-position:50% 70%}
