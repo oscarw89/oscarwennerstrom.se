@@ -1,7 +1,7 @@
 // Videon hämtas först när sidan är klar. Den som har bett om mindre rörelse eller sparar data får stillbilden och kan starta själv.
 const box = document.querySelector('.film'), video = box.querySelector('video'), button = box.querySelector('button');
 let wanted = !matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData, seen = false;
-const file = `film/vinter-${innerWidth * Math.min(devicePixelRatio, 2) > 1000 ? 1600 : 960}`;
+const file = `/film/vinter-${innerWidth * Math.min(devicePixelRatio, 2) > 1000 ? 1600 : 960}`;
 let av1 = video.canPlayType('video/mp4; codecs="av01.0.08M.08"') === 'probably';
 const label = () => { button.textContent = wanted ? 'Pausa' : 'Spela'; };
 function sync() {
