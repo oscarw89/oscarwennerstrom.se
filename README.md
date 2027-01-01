@@ -6,6 +6,7 @@ Min hemsida. Den är helt statisk och ligger i `public`, utan byggsteg. Startsid
 - **Lägga ut:** Cloudflare gör det vid push till `main`, när repot är kopplat till Workern `oscarwennerstrom`.
 - **Sök och AI:** `robots.txt` släpper in sökmotorer och AI-sök men stänger ute robotar som samlar in träningsdata. Stäng av Cloudflares egen hanterade robots.txt och "Block AI bots", annars kan de ändra på det.
 - **Bilder och kartor:** `visa.js` öppnar dem i helskärm. En ny bild är en rad i listan `.strip` och tre storlekar i `bilder`. Kartorna i `kartor` är ritade av spelets egen kod (`src/karta.js`), en för liggande och en för stående skärm.
+- **Affischer:** `bilder/affisch-*.webp` på 3D-kontorets sida länkar till spelet med `?start=<plats>`. Platserna heter som i `PLACES` i spelets `src/walk.js`. Ett okänt namn ger en slumpad start.
 - **När något ändras:** uppdatera datumen i `sitemap.xml` och i JSON-LD på sidorna, och håll `llms.txt` lika med sidan.
 
 Typsnittet är Familjen Grotesk (SIL OFL 1.1, `public/typsnitt/OFL.txt`).
