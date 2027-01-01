@@ -7,9 +7,9 @@
 <meta name="description" content="Oscar Wennerströms hemsida. Först ut är Roslagen Rally, ett rallyspel i webbläsaren på riktiga vägar i Roslagen. Mer kommer snart.">
 <link rel="canonical" href="https://oscarwennerstrom.se/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1a2136" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#1a2136">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="sv_SE">
 <meta property="og:site_name" content="Oscar Wennerström">
@@ -25,6 +25,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="typsnitt/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="stil.css">
+<script src="film.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://oscarwennerstrom.se/#sida","url":"https://oscarwennerstrom.se/","name":"Oscar Wennerström","alternateName":["Oscar Wennerstrom","oscarwennerstrom.se"],"description":"Oscar Wennerströms hemsida. Först ut är Roslagen Rally, ett rallyspel i webbläsaren på riktiga vägar i Roslagen. Mer kommer snart.","inLanguage":"sv-SE","publisher":{"@id":"https://oscarwennerstrom.se/#oscar"}},{"@type":"Person","@id":"https://oscarwennerstrom.se/#oscar","name":"Oscar Wennerström","alternateName":"Oscar Wennerstrom","url":"https://oscarwennerstrom.se/"},{"@type":"WebPage","@id":"https://oscarwennerstrom.se/#start","url":"https://oscarwennerstrom.se/","name":"Oscar Wennerström","isPartOf":{"@id":"https://oscarwennerstrom.se/#sida"},"about":{"@id":"https://oscarwennerstrom.se/#oscar"},"mainEntity":{"@id":"https://oscarwennerstrom.se/#rally"},"inLanguage":"sv-SE","datePublished":"2027-01-01","dateModified":"2027-01-01","primaryImageOfPage":"https://oscarwennerstrom.se/bilder/delning.jpg"},{"@type":"VideoGame","@id":"https://oscarwennerstrom.se/#rally","name":"Roslagen Rally","description":"Ett rallyspel för en spelare som körs i webbläsaren, på riktiga vägar i Roslagen. Tio etapper på sammanlagt 91 km, tre bilar och fyra årstider.","genre":"Rally","gamePlatform":"Webbläsare","operatingSystem":"Alla med en modern webbläsare","applicationCategory":"Game","playMode":"https://schema.org/SinglePlayer","inLanguage":"sv-SE","image":"https://oscarwennerstrom.se/bilder/delning.jpg","creator":{"@id":"https://oscarwennerstrom.se/#oscar"},"creativeWorkStatus":"Under utveckling"}]}</script>
 </head>
 <body>
@@ -34,10 +35,11 @@
 </header>
 <main>
 <article aria-labelledby="rally">
-<picture>
-<source media="(prefers-color-scheme: dark)" type="image/webp" srcset="bilder/vinter-800.webp 800w, bilder/vinter-1400.webp 1400w, bilder/vinter-2000.webp 2000w" sizes="100vw">
-<img class="hero" src="bilder/sommar-1400.webp" srcset="bilder/sommar-800.webp 800w, bilder/sommar-1400.webp 1400w, bilder/sommar-2000.webp 2000w" sizes="100vw" width="2000" height="900" fetchpriority="high" alt="Rallybilen Turbo 112 i Roslagen Rally, på en skogsväg med gärsgård i backen bakom">
-</picture>
+<div class="film">
+<img class="hero" src="bilder/film-1600.webp" srcset="bilder/film-800.webp 800w, bilder/film-1600.webp 1600w" sizes="100vw" width="1600" height="700" fetchpriority="high" alt="Rallybilen Turbo 112 i Roslagen Rally kör på en snöig väg en vinterkväll, förbi en röd stuga">
+<video class="hero" muted loop playsinline preload="none" width="1600" height="700" aria-hidden="true" hidden></video>
+<button type="button" hidden>Pausa</button>
+</div>
 <div class="band two">
 <div>
 <h2 id="rally">Roslagen Rally</h2>

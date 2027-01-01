@@ -1,6 +1,6 @@
 # oscarwennerstrom.se
 
-Min hemsida. Den är helt statisk och ligger i `public`, utan byggsteg. Spelet Roslagen Rally har ett eget repo och en egen Worker, så de påverkar inte varandra.
+Min hemsida. Den är helt statisk och ligger i `public`, utan byggsteg. Videon `public/film` är en loop inspelad ur spelet, och när spelet har fått sin adress kan den bytas mot en iframe (då behövs `frame-src` i `_headers`). Spelet Roslagen Rally har ett eget repo och en egen Worker, så de påverkar inte varandra.
 
 - **Titta lokalt:** `npx wrangler dev`
 - **Lägga ut:** Cloudflare gör det vid push till `main`, när repot är kopplat till Workern `oscarwennerstrom`.
