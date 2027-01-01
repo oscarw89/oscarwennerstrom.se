@@ -10,4 +10,4 @@ Oscar Wennerström har jobbat som fullstackutvecklare sedan 2010, mest med C#, .
 
 ## Projekt
 
-- [Roslagen Rally](https://oscarwennerstrom.se/roslagen-rally/): ett rallyspel för en spelare som körs i webbläsaren, på riktiga vägar i Roslagen. Tio etapper på sammanlagt 91 km, tre bilar och fyra årstider. Vägarna kommer från OpenStreetMap och höjderna mest från Lantmäteriet. Spelet är under utveckling och inte öppet än.
+- [Roslagen Rally](https://oscarwennerstrom.se/roslagen-rally/): ett rallyspel för en spelare som körs i webbläsaren, på riktiga vägar i Roslagen. Tio etapper på sammanlagt 91 km, fyra bilar och fyra årstider. Vägarna kommer från OpenStreetMap och höjderna mest från Lantmäteriets markhöjdmodell. Husens form kommer också från Lantmäteriet, och takens form räknas fram ur laserdata där den finns. Spelet är under utveckling och inte öppet än.
