@@ -1,0 +1,43 @@
+# Sök och AI-svar som länkar hit är välkomna. Träning av AI-modeller är det inte.
+# Innehållet undantas från text- och datautvinning för träning enligt artikel 4 i direktiv (EU) 2019/790.
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+# AI-sök och hämtning när en person frågar
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+# Insamling för träning
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: FacebookBot
+User-agent: Amazonbot
+User-agent: cohere-training-data-crawler
+User-agent: cohere-ai
+User-agent: AI2Bot
+User-agent: Diffbot
+User-agent: omgili
+User-agent: omgilibot
+User-agent: PanguBot
+User-agent: Timpibot
+User-agent: ImagesiftBot
+User-agent: img2dataset
+Disallow: /
+
+Sitemap: https://oscarwennerstrom.se/sitemap.xml
