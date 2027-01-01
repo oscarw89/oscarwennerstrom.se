@@ -95,3 +95,4 @@ html:has(.viewer[open]){overflow:hidden}
 .from:focus-visible{outline-color:#fff}
 .pair .wide{grid-column:1/-1}
 .two .steps{grid-template-columns:minmax(0,1fr);align-content:start;margin-top:clamp(24px,3vw,48px)}
+@media(min-width:701px){.strip.stor li{flex-basis:66vw}}
