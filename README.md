@@ -9,6 +9,7 @@ Min hemsida. Den är helt statisk och ligger i `public`, utan byggsteg. Startsid
 - **Startsidans bildspel:** `bildspel.js` blandar bilderna i listan `games`. En ny bild är en rad där och tre storlekar i `bilder`.
 - **Affischer:** `bilder/affisch-*.webp` på 3D-kontorets sida länkar till spelet med `?start=<plats>`. Platserna heter som i `PLACES` i spelets `src/walk.js`. Ett okänt namn ger en slumpad start.
 - **Kör Roslagsbanan:** sidan är en försmak som fylls på. Underlaget finns i spelets repo, `docs/PLAN.md` och `dagbok/`. Kartorna `kartor/bana-*.webp` är ritade av koden i dess `kartor/index.html`.
+- **Nya bilder:** pusha bilderna först och sidan som visar dem när de svarar 200. Annars kan Cloudflare spara ett 404-svar i en vecka. Byter en bild innehåll får den `?2` efter namnet.
 - **När något ändras:** uppdatera datumen i `sitemap.xml` och i JSON-LD på sidorna, och håll `llms.txt` lika med sidan.
 
 Typsnittet är Familjen Grotesk (SIL OFL 1.1, `public/typsnitt/OFL.txt`).
