@@ -59,10 +59,11 @@
 </section>
 <section class="band" aria-labelledby="taget">
 <h2 id="taget">Tågen tar form</h2>
-<p class="lead">Tre tåg byggs i 3D. Dra i X15p och X10p för att snurra dem, och tryck på en bild för att se den stor.</p>
-<div class="tva">
-<figure class="snurr"><div><video data-src="/film/snurr-x15p.mp4" poster="/bilder/bana-snurr-x15p.webp" width="1280" height="640" muted loop playsinline preload="none" aria-label="Främsta vagnen på X15p snurrar ett varv"></video><button type="button" hidden>Pausa</button></div><figcaption>X15p, det nya.</figcaption></figure>
-<figure class="snurr"><div><video data-src="/film/snurr-x10p.mp4" poster="/bilder/bana-snurr-x10p.webp" width="1280" height="640" muted loop playsinline preload="none" aria-label="Främsta vagnen på X10p snurrar ett varv"></video><button type="button" hidden>Pausa</button></div><figcaption>X10p, det gamla.</figcaption></figure>
+<p class="lead">Tre tåg byggs i 3D. Dra i ett tåg för att snurra det. Tryck på ett tåg eller en bild för att se det stort.</p>
+<div class="tagen">
+<figure class="snurr"><div><video data-src="/film/snurr-x15p.mp4" poster="/bilder/bana-snurr-x15p.webp" width="1280" height="640" muted loop playsinline preload="none" aria-label="Främsta vagnen på X15p snurrar ett varv"></video><button type="button" class="stort" aria-label="Visa X15p stort" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></button><button type="button" class="paus" hidden>Pausa</button></div><figcaption>X15p, det nya.</figcaption></figure>
+<figure class="snurr"><div><video data-src="/film/snurr-x10p.mp4" poster="/bilder/bana-snurr-x10p.webp" width="1280" height="640" muted loop playsinline preload="none" aria-label="Främsta vagnen på X10p snurrar ett varv"></video><button type="button" class="stort" aria-label="Visa X10p stort" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></button><button type="button" class="paus" hidden>Pausa</button></div><figcaption>X10p, det gamla.</figcaption></figure>
+<figure class="snurr"><div><video data-src="/film/snurr-x3p.mp4" poster="/bilder/bana-snurr-x3p.webp" width="1280" height="640" muted loop playsinline preload="none" aria-label="Veterantåget X3p snurrar ett varv"></video><button type="button" class="stort" aria-label="Visa X3p stort" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></button><button type="button" class="paus" hidden>Pausa</button></div><figcaption>X3p, veterantåget.</figcaption></figure>
 </div>
 <h3 class="grupp">X15p, det nya tåget</h3>
 <ul class="smatt" data-visa>
@@ -173,6 +174,12 @@
 </footer>
 <dialog class="viewer" aria-label="Bildvisning">
 <img alt="">
+<p aria-live="polite"></p>
+<button type="button" data-step="-1" aria-label="Föregående">←</button>
+<button type="button" data-step="1" aria-label="Nästa">→</button>
+<button type="button" class="shut" aria-label="Stäng">×</button>
+</dialog>
+<dialog class="viewer stor" aria-label="Tåg som snurrar">
 <p aria-live="polite"></p>
 <button type="button" data-step="-1" aria-label="Föregående">←</button>
 <button type="button" data-step="1" aria-label="Nästa">→</button>
