@@ -1,6 +1,6 @@
 # oscarwennerstrom.se
 
-Min hemsida. Den är helt statisk och ligger i `public`, utan byggsteg. Startsidan är `index.html` och Roslagen Rally, 3D-kontoret och Kör Roslagsbanan har egna sidor i `roslagen-rally/`, `3d-kontoret/` och `roslagsbanan/`. Videon `public/film` är en loop inspelad ur spelet. Spelet Roslagen Rally ligger på https://rally.oscarwennerstrom.se/ och har ett eget repo och en egen Worker, så de påverkar inte varandra.
+Min hemsida. Den är helt statisk och ligger i `public`, utan byggsteg. Startsidan är `index.html` och Roslagen Rally, 3D-kontoret och Kör Roslagsbanan har egna sidor i `roslagen-rally/`, `3d-kontoret/` och `roslagsbanan/`. Videon `public/film` är en loop inspelad ur spelet. Spelet Roslagen Rally ligger på https://rally.oscarwennerstrom.se/ och har ett eget repo och en egen Worker, så de påverkar inte varandra. Kör Roslagsbanan ligger på samma sätt på https://roslagsbanan.oscarwennerstrom.se/.
 
 - **Titta lokalt:** `npx wrangler dev`
 - **Lägga ut:** Cloudflare gör det vid push till `main`, när repot är kopplat till Workern `oscarwennerstrom`.
