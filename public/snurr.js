@@ -5,7 +5,7 @@ let at = 0;
 for (const [i, box] of document.querySelectorAll('.snurr').entries()) {
   const video = box.querySelector('video'), button = box.querySelector('.paus'), open = box.querySelector('.stort');
   let wanted = !calm, seen = false, loading = null, from = null, goal = null, dragged = false;
-  const label = () => { button.textContent = wanted ? 'Pausa' : 'Snurra'; };
+  const label = () => { button.textContent = wanted ? 'Pausa' : 'Snurra'; button.classList.toggle('on', wanted); };
   const get = (file) => fetch(file).then((r) => { if (!r.ok) throw r.status; return r.blob(); }).then((b) => URL.createObjectURL(b));
   const load = () => (loading ??= get(video.dataset.src).then((url) => { video.src = url; }).catch(() => { button.hidden = true; }));
   const visible = () => (stor.open ? stor.contains(video) : seen);
@@ -23,6 +23,7 @@ for (const [i, box] of document.querySelectorAll('.snurr').entries()) {
     if (!url || !video.src) return;
     const still = document.createElement('canvas');
     if (video.videoWidth && stor.contains(video)) {
+      still.dataset.src = video.dataset.src; // samma storlek som filmen
       still.width = video.videoWidth; still.height = video.videoHeight;
       still.getContext('2d').drawImage(video, 0, 0);
       stor.prepend(still);
