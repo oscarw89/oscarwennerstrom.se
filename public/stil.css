@@ -101,11 +101,13 @@ html:has(.viewer[open]){overflow:hidden}
 .smatt small{display:block;margin-top:4px;font-size:14px;line-height:1.5;color:var(--soft)}
 .smatt small a{display:inline;text-decoration:underline}
 .grupp{margin-top:clamp(28px,3.4vw,56px)}
+.tagen .smatt{grid-template-columns:minmax(0,1fr)}
 .tagen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(14px,2vw,32px);margin-top:clamp(24px,3vw,48px)}
-@media(max-width:700px){.tagen{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.tagen{grid-template-columns:minmax(0,1fr);row-gap:48px}.tagen .smatt{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .snurr{position:relative;margin:0;color:var(--soft)}
 .snurr div{aspect-ratio:2;margin-bottom:10px;background:#cbd5e1}
 .snurr figcaption{min-height:44px;padding-right:110px}
+.snurr h3{margin:0;color:var(--ink,inherit)}
 .snurr video{display:block;width:100%;height:auto;aspect-ratio:2;background:#cbd5e1;cursor:grab;touch-action:pan-y}
 .snurr video:active{cursor:grabbing}
 .snurr button{right:0;bottom:0;background:var(--red)}
